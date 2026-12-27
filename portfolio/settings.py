@@ -25,8 +25,11 @@ SECRET_KEY = 'django-insecure-2&zu0q%c8y)+n-sj*xjuj&d4(m=x8+p-2w*baou*d&&r-ehb$b
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
-
+ALLOWED_HOSTS = [
+    "afrin-dev-leetcode-backend-production.up.railway.app",
+    "127.0.0.1",
+    "localhost",
+]
 
 # Application definition
 
